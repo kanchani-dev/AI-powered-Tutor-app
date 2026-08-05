@@ -1,4 +1,4 @@
-# AI Tutor — Frontend (Class 1–5)
+gi# AI Tutor — Frontend (Class 1–5)
 
 Plain HTML / CSS / JS — no build step, no npm required. Opens straight in
 VS Code.
